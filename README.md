@@ -1,26 +1,35 @@
 <h1 align="center">Hi, I'm Thalita 👋</h1>
 
 <p align="center">
-  <em>Full-Stack Developer building modern, scalable web apps</em>
+  <em>Junior full-stack developer and Business Information Technology student at FHNW</em>
 </p>
 
 ## About Me
 
+I build web apps with React, Node.js and MongoDB, from online shops and admin consoles to websites for local businesses. Before tech I worked in hospitality, which shaped how I work with people and think about the users of what I build.
+
 🌍 Based in **Switzerland**  
-💬 Speak **English, Português, Español, Deutsch**  
-💡 I enjoy building **real-world applications that solve practical problems**  
-🤝 Strong believer in **teamwork, clean code, and continuous improvement**  
-⚡ Always learning and pushing beyond my comfort zone
+💬 I speak **English, Português, Español and Deutsch**  
+🔎 Looking for an **IT working student role or internship in Zurich**, 60% (Mon–Wed) from February 2027
+
+## Featured Projects
+
+| Project | What it is | Demo |
+| --- | --- | --- |
+| [Brew Commerce](https://github.com/ThalitadosReis/brew-commerce) | Coffee shop with Stripe checkout and admin console | [Live](https://brew-commerce.vercel.app) |
+| [Maison Salon](https://github.com/ThalitadosReis/maison-salon) | Salon website with online reservations | [Live](https://maison-salon.netlify.app) |
+| [Physio+](https://github.com/ThalitadosReis/physio-plus) | Clinic website with appointment booking | [Live](https://physioplus-web.netlify.app) |
+| [Bold Brew Café](https://github.com/ThalitadosReis/bold-brew-cafe) | Café website with an editable menu | [Live](https://boldbrew-cafe.netlify.app) |
 
 ## Tech Stack
 
-**Frontend:** React, Next.js, TypeScript, Tailwind  
-**Backend:** Node.js, Express  
-**Database:** MongoDB  
+**Frontend:** React, Next.js, TypeScript, Tailwind CSS  
+**Backend:** Node.js, Express, Python  
+**Databases:** MongoDB, PostgreSQL  
 **Tools:** Git, GitHub, VS Code, Vite  
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,py,react,nextjs,nodejs,express,mongodb,html,css,tailwind,git,github,vscode,vite" />
+  <img src="https://skillicons.dev/icons?i=js,ts,py,react,nextjs,nodejs,express,mongodb,postgres,html,css,tailwind,git,github,vscode,vite" />
 </div>
 
 ## Connect with Me
