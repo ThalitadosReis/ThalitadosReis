@@ -59,6 +59,6 @@ I build web apps with React, Node.js and MongoDB, from online shops and admin co
 
 ## Connect with Me
 
-[![Email](https://img.shields.io/badge/Email-dosreistha@gmail.com-D14836?style=for-the-badge&labelColor=101010)](mailto:dosreistha@gmail.com)
+[![Email](https://img.shields.io/badge/Email-hello@thalitadosreis.ch-D14836?style=for-the-badge&labelColor=101010)](mailto:hello@thalitadosreis.ch)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Thalita%20dos%20Reis-0077B5?style=for-the-badge&labelColor=101010)](https://www.linkedin.com/in/thalitadosreis/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-thalitadosreis.ch-F9A825?style=for-the-badge&labelColor=101010)](https://thalitadosreis.ch)
